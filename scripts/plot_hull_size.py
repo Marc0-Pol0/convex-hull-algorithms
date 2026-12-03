@@ -2,7 +2,7 @@ from plot import *
 import math
 
 def plot_number():
-    fig = plt.figure()
+    fig = plt.figure(figsize=(12, 7))
     for i,cls in enumerate(["A","B","C","D"],start=1):
         ax = plt.subplot(2,2,i)
         ax.set_title(f"Dataset {cls}")
@@ -12,6 +12,7 @@ def plot_number():
         
         
     
+    fig.tight_layout()
     plt.show()
 
 plot_number()
