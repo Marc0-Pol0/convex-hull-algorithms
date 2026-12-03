@@ -7,7 +7,7 @@ Two 2D convex hull algorithms, implemented from scratch in Java and benchmarked 
 ![Convex hulls of the four dataset families](docs/figures/datasets-hulls.png)
 
 **Context.**
-- Course: INF421 *Design and Analysis of Algorithms*, École Polytechnique, autumn 2022.
+- Course: INF421 *Design and Analysis of Algorithms*, École Polytechnique, winter 2023.
 - Team project by Marco Paina and Jonas Wehrung-Montpezat.
 - The assignment was written by Marc Glisse (Inria) and came with no starter code. Everything except Java's sort, its random number generator and the JFreeChart plotting library is our own.
 
@@ -55,7 +55,7 @@ On dataset A, where the hull size is bounded, MBC matches the sweep. It also sca
 - Both hulls are drawn over the same points, so we can check them visually.
 - The quickselect is tested against a median computed by sorting.
 - We re-ran the code before publishing: both algorithms returned identical hulls in 700 random runs on datasets A, B, C and E (5 to 100,000 points).
-- On dataset D with 10,000 or more points, the sweep can miss a few hull vertices (about 0.7% at 100,000 points). The orientation test uses plain floating-point arithmetic, as the assignment allowed, and fails on nearly collinear points.
+- On dataset D (every point is on the hull), from about 1,000 points the sweep occasionally misses a hull vertex (about 0.7% of them at 100,000 points). The orientation test uses plain floating-point arithmetic, as the assignment allowed, and fails on nearly collinear points.
 
 ## Getting started
 
