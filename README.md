@@ -55,7 +55,7 @@ On dataset A, where the hull size is bounded, MBC matches the sweep. It also sca
 - Both hulls are drawn over the same points, so we can check them visually.
 - The quickselect is tested against a median computed by sorting.
 - We re-ran the code before publishing: both algorithms returned identical hulls in 700 random runs on datasets A, B, C and E (5 to 100,000 points).
-- On dataset D (every point is on the hull), from about 1,000 points the sweep occasionally misses a hull vertex (about 0.7% of them at 100,000 points). The orientation test uses plain floating-point arithmetic, as the assignment allowed, and fails on nearly collinear points.
+- On dataset D (every point is on the hull), from about 1,000 points the sweep occasionally misses a hull vertex (about 0.7% of them at 100,000 points). Neighboring points on the circle are nearly collinear, and our orientation test uses plain floating-point arithmetic. The assignment explicitly allowed this: it warns that "a numerical imprecision may let your program think that a point is slightly above a line while it is slightly below", and lets us "assume [...] that 3 points cannot be aligned".
 
 ## Getting started
 
